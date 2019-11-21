@@ -36,6 +36,7 @@ One of the biggest strengths of the project was our ability to analyze and inter
 
 #### 7.0 References
  “New Study Shows We Work Harder When We Are Happy.” Warwick, University of WarWick, 21 Mar. 2014, https://warwick.ac.uk/newsandevents/pressreleases/new_study_shows/.
+
 **Link to Data Sets:**  
 https://www.kaggle.com/unsdsn/world-happiness?fbclid=IwAR31xIt6p8pRTbJdSqanFS3FIwHYqwe0XN6QgBJj3Tp8_CKDDgxXMWGdFrI
 
@@ -48,7 +49,7 @@ https://www.kaggle.com/unsdsn/world-happiness?fbclid=IwAR31xIt6p8pRTbJdSqanFS3FI
 | Whisker High       | A form of comparison in rank placement in the upper echelon         | Quantitative  | Interval   |
 | Whisker Low      | A form of comparison in rank placement in the lower echelon| Quantitative | Interval   |
 | Economy GDP      | The amount of productivity in capital that affected happiness     |  Quantitative | Interval   |
-| Family| are neat      |  Amount of birthrate per family averaged that affected happiness | Interval   |
+| Family| Amount of birthrate per family averaged that affected happiness   |  Quantitative | Interval   |
 | Health Life Expectancy       | Averaged life expectancy that affected happiness| Quantitative | Interval   |
 | Freedom    | Amount of freedom that affected happiness score| Quantitative| Interval   |
 | Generosity      | Amount of generosity that affected happiness score|   Quantitative | Interval   |
