@@ -66,13 +66,13 @@ https://www.kaggle.com/unsdsn/world-happiness?fbclid=IwAR31xIt6p8pRTbJdSqanFS3FI
 
 #### Appendix 2: Reflections
 
-**Rahul Prasad**:
+**Rahul Prasad**: We are still working diligently on the project, and thus there has not been too much time to reflect on what I have learned from it yet. I am excited to analyze the data fully and see what correlations we can uncover between factors like "Family" and "Freedom" and overall happiness. Part of what makes this project so exciting is that there are no explicit deliverables or project specifications, which allows us as a team to decide what information we want to explore, and what takeaways we think are important to share with others. I love that all the information we are using is available to the public because I think it is important that the research we conduct is easily replicable by others in order to enhance its validity.
 
 **Geo Cabatingan**:
 
 **Pow Areepipatkul**:
 
-**Welson Nguyen**: It feels a bit early to really encompass what I have developed personally as the project is still being developed for its final stages. However, I am satisfied with the data analyzation portion of the project. It can become rewarding to find patterns and trends in a subject that is subjective as this one. At times working on the project can be tough, since the skills involved are out of the comfort zone, but it has so far been a great real-world practice in team collaborative thinking. This project has given me practice in my critical thinking when analyzing data to find trends and relationships between certain variables. This becomes even more exciting when further coding will soon be used to implement our understanding of the data set. As time move further, I aim to improve my skill in coding and analytical/critical thinking within this project to present a more presentable final visualization report.
+**Welson Nguyen**: It feels a bit early to really encompass what I have developed personally as the project is still being developed for its final stages. However, I am satisfied with the data analyzation portion of the project. It can become rewarding to find patterns and trends in a subject that is subjective as this one. At times working on the project can be tough, since the skills involved are out of the comfort zone, but it has so far been a great real-world practice in team collaborative thinking. This project has given me practice in my critical thinking when analyzing data to find trends and relationships between certain variables. This becomes even more exciting when further coding will soon be used to implement our understanding of the data set. As time moves further, I aim to improve my skill in coding and analytical/critical thinking within this project to present a more presentable final visualization report.
 
 #### Appendix 3: Use of Envisioning Cards  
 
