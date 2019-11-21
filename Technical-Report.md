@@ -1,7 +1,15 @@
 ### Appendix: P2: Technical Report
 **What Sparks Joy: Examining the Factors Behind Global Happiness**  
 Codename: Utopia  
+
+##### Team Members:
 Rahul Prasad, Welson Nguyen, Geo Cabatingan, Pow Areepipatkul
+
+##### Affiliation 
+Info-201: Technical Foundations of Informatics
+The Information School
+University of Washington
+Autumn 2019
 
 #### 1.0 Introduction  
 ##### 1.1 Problem Situation
