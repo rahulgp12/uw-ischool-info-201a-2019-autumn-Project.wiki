@@ -6,13 +6,10 @@ Codename: Utopia
 Rahul Prasad, Welson Nguyen, Geo Cabatingan, Pow Areepipatkul
 
 ##### Affiliation 
-Info-201: Technical Foundations of Informatics
-
-The Information School
-
-University of Washington
-
-Autumn 2019
+Info-201: Technical Foundations of Informatics <br>
+The Information School <br>
+University of Washington <br>
+Autumn 2019 <br>
 
 #### 1.0 Introduction  
 ##### 1.1 Problem Situation
