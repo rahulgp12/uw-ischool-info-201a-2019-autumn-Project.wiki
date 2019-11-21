@@ -55,4 +55,13 @@ https://www.kaggle.com/unsdsn/world-happiness?fbclid=IwAR31xIt6p8pRTbJdSqanFS3FI
 | Generosity      | Amount of generosity that affected happiness score|   Quantitative | Interval   |
 | Trust in Government | Amount of trust that affected happiness score    |    Quantitative | Interval   |
 | Dystopia Residual    | Happiness score add with factors that are unexplained | Quantitative | Interval   |
-\
+
+#### Appendix 2: Reflections
+
+**Rahul Prasad**:
+
+**Geo Cabatingan**:
+
+**Pow Areepipatkul**:
+
+**Welson Nguyen**: It feels a bit early to really encompass what I have developed personally as the project is still being developed for its final stages. However, I am satisfied with the data analyzation portion of the project. It can become rewarding to find patterns and trends in a subject that is subjective as this one. At times working on the project can be tough, since the skills involved are out of the comfort zone, but it has so far been a great real-world practice in team collaborative thinking. This project has given me practice in my critical thinking when analyzing data to find trends and relationships between certain variables. This becomes even more exciting when further coding will soon be used to implement our understanding of the data set. As time move further, I aim to improve my skill in coding and analytical/critical thinking within this project to present a more presentable final visualization report.  
