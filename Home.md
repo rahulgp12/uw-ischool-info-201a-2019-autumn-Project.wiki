@@ -1,1 +1,1 @@
-Welcome to the uw-ischool-info-201a-2019-autumn-Project wiki!
+Welcome to the our Global Happiness Study! Links to each Wiki Page is on the right sidebar.
